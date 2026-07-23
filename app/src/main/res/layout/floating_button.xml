@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <!-- Étiquette de statut au-dessus du bouton -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Appuie pour dicter"
+        android:textColor="#FFFFFF"
+        android:textSize="10sp"
+        android:background="#AA000000"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp"
+        android:layout_marginBottom="4dp"/>
+
+    <!-- Bouton micro circulaire -->
+    <ImageButton
+        android:id="@+id/btnMic"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:src="@android:drawable/ic_btn_speak_now"
+        android:background="@drawable/circle_button_bg"
+        android:colorFilter="#FFFFFF"
+        android:padding="14dp"
+        android:elevation="8dp"
+        android:contentDescription="Bouton microphone"/>
+
+</LinearLayout>
